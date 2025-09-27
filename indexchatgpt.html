@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HotelBooking | Modern Travel</title>
+  <!-- Tailwind Play CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+  <!-- 🔹 Navbar -->
+  <header class="bg-white shadow-md fixed w-full top-0 z-50">
+    <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+      <h1 class="text-2xl font-bold text-blue-600">HotelBooking</h1>
+      <nav class="hidden md:flex space-x-6 text-gray-600 font-medium">
+        <a href="#" class="hover:text-blue-600">Beranda</a>
+        <a href="#destinasi" class="hover:text-blue-600">Destinasi</a>
+        <a href="#promo" class="hover:text-blue-600">Promo</a>
+        <a href="#kontak" class="hover:text-blue-600">Kontak</a>
+      </nav>
+      <button class="md:hidden text-gray-700">☰</button>
+    </div>
+  </header>
+
+  <!-- 🔹 Hero Section -->
+  <section class="relative bg-cover bg-center h-screen" style="background-image: url('https://source.unsplash.com/1600x900/?hotel,resort');">
+    <div class="absolute inset-0 bg-black/50"></div>
+    <div class="relative z-10 flex flex-col justify-center items-center h-full text-center text-white px-4">
+      <h2 class="text-4xl md:text-6xl font-extrabold">Temukan Hotel Impianmu</h2>
+      <p class="mt-4 text-lg md:text-2xl">Booking mudah, cepat, dan terpercaya</p>
+      
+      <!-- 🔹 Search Box -->
+      <div class="bg-white p-6 rounded-2xl shadow-lg mt-8 w-full max-w-3xl">
+        <form class="grid grid-cols-1 md:grid-cols-4 gap-4">
+          <input type="text" placeholder="Lokasi / Kota" class="border p-3 rounded-lg w-full focus:ring-2 focus:ring-blue-500" />
+          <input type="date" class="border p-3 rounded-lg w-full focus:ring-2 focus:ring-blue-500" />
+          <input type="date" class="border p-3 rounded-lg w-full focus:ring-2 focus:ring-blue-500" />
+          <button type="submit" class="bg-blue-600 hover:bg-blue-700 text-white font-semibold py-3 rounded-lg">Cari Hotel</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- 🔹 Destinasi Populer -->
+  <section id="destinasi" class="py-16 container mx-auto px-4">
+    <h3 class="text-3xl font-bold text-center mb-10">Destinasi Populer</h3>
+    <div class="grid gap-6 md:grid-cols-3">
+      <div class="bg-white rounded-xl shadow hover:shadow-xl transition">
+        <img src="https://source.unsplash.com/600x400/?bali,beach" alt="Bali" class="rounded-t-xl">
+        <div class="p-5">
+          <h4 class="text-xl font-semibold">Bali</h4>
+          <p class="text-gray-600 mt-2">Nikmati suasana pantai dan resort terbaik di Bali.</p>
+        </div>
+      </div>
+      <div class="bg-white rounded-xl shadow hover:shadow-xl transition">
+        <img src="https://source.unsplash.com/600x400/?jakarta,hotel" alt="Jakarta" class="rounded-t-xl">
+        <div class="p-5">
+          <h4 class="text-xl font-semibold">Jakarta</h4>
+          <p class="text-gray-600 mt-2">Hotel modern di pusat kota dengan akses mudah.</p>
+        </div>
+      </div>
+      <div class="bg-white rounded-xl shadow hover:shadow-xl transition">
+        <img src="https://source.unsplash.com/600x400/?yogyakarta,temple" alt="Yogyakarta" class="rounded-t-xl">
+        <div class="p-5">
+          <h4 class="text-xl font-semibold">Yogyakarta</h4>
+          <p class="text-gray-600 mt-2">Rasakan keramahan dan budaya khas Jogja.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 🔹 Promo -->
+  <section id="promo" class="bg-blue-600 text-white py-16">
+    <div class="container mx-auto px-4 text-center">
+      <h3 class="text-3xl font-bold mb-6">Promo Spesial Akhir Tahun</h3>
+      <p class="mb-6 text-lg">Dapatkan diskon hingga 50% untuk hotel pilihan.</p>
+      <a href="#" class="bg-white text-blue-600 px-6 py-3 rounded-full font-semibold shadow hover:bg-gray-100 transition">Lihat Promo</a>
+    </div>
+  </section>
+
+  <!-- 🔹 Kontak -->
+  <section id="kontak" class="py-16 container mx-auto px-4">
+    <h3 class="text-3xl font-bold text-center mb-10">Hubungi Kami</h3>
+    <form class="max-w-2xl mx-auto space-y-4">
+      <input type="text" placeholder="Nama" class="border p-3 rounded-lg w-full focus:ring-2 focus:ring-blue-500" />
+      <input type="email" placeholder="Email" class="border p-3 rounded-lg w-full focus:ring-2 focus:ring-blue-500" />
+      <textarea placeholder="Pesan" class="border p-3 rounded-lg w-full h-32 focus:ring-2 focus:ring-blue-500"></textarea>
+      <button type="submit" class="bg-blue-600 hover:bg-blue-700 text-white px-6 py-3 rounded-lg font-semibold">Kirim Pesan</button>
+    </form>
+  </section>
+
+  <!-- 🔹 Footer -->
+  <footer class="bg-gray-900 text-gray-400 py-8 text-center">
+    <p>&copy; 2025 HotelBooking. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
